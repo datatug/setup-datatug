@@ -6,7 +6,7 @@ on:
 permissions:
   contents: read
 env:
-  DATATUG_VERSION: v0.162.3
+  DATATUG_VERSION: v0.162.4
 jobs:
   test:
     strategy:
